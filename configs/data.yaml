@@ -1,0 +1,32 @@
+dataset_root: final
+metadata_path: final/metadata.csv
+reviews_override_path: data/reviews/review_overrides.csv
+review_sheet_path: data/reviews/text_review.csv
+report_dir: reports/data
+manifests_dir: manifests
+
+audio:
+  expected_channels: 1
+  expected_sample_rate: 24000
+  expected_sample_width_bytes: 2
+  duration_tolerance_sec: 0.05
+
+text:
+  approved_punctuation:
+    - "።"
+    - "፣"
+    - "፤"
+    - "፦"
+    - "?"
+  rare_char_max_count: 3
+
+audit:
+  long_clip_threshold_sec: 12.0
+  cps_low_threshold: 5.25
+  cps_high_threshold: 9.80
+  random_sample_fraction: 0.10
+  random_seed: 42
+
+split:
+  validation_chapter: 6
+  test_chapter: 18

@@ -1,0 +1,7 @@
+# Install on Google Colab or remote GPU machine (do not install on limited local PC)
+torch
+transformers
+accelerate
+datasets
+uroman
+jiwer

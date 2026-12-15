@@ -5,9 +5,41 @@ build/
 dist/
 wheels/
 *.egg-info
+.pytest_cache/
+.ruff_cache/
 
 # Virtual environments
 .venv
 
+# Immutable source data & local plan
 final/
 IMPLEMENTATION_PLAN.md
+
+# Generated data, manifests, reports, outputs, and caches
+data/
+manifests/
+reports/
+outputs/
+*.wav
+*.flac
+*.mp3
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+
+# Generated data, manifests, reports, outputs, and caches
+data/
+manifests/
+reports/
+outputs/
+*.wav
+*.flac
+*.mp3
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
