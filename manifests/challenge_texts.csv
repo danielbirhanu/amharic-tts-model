@@ -1,0 +1,65 @@
+id,category,text,notes
+chal_001,short_declarative,ዛሬ ጠዋት ሰማዩ ንጹህ ነው።,short declarative weather sentence
+chal_002,short_declarative,ቡናው ገና አልፈላም።,short everyday sentence
+chal_003,short_declarative,በሩን በቀስታ ዝጋው።,short imperative/declarative
+chal_004,short_declarative,መጽሐፉ ጠረጴዛው ላይ ተቀምጧል።,short sentence with ሐ
+chal_005,short_declarative,ልጆቹ በግቢው ውስጥ ይጫወታሉ።,short sentence
+chal_006,short_declarative,ዝናቡ ቀኑን ሙሉ ሲዘንብ ዋለ።,short sentence
+chal_007,short_declarative,ትምህርት ቤቱ በጠዋት ይከፈታል።,short sentence
+chal_008,short_declarative,አዲሱ መንገድ በቅርቡ ተመረቀ።,short sentence
+chal_009,long_declarative,"የከተማው ባቡር መስመር በየቀኑ በሺዎች የሚቆጠሩ ተጓዦችን በሰዓቱ በማድረስ የትራንስፖርት ችግሩን በከፍተኛ ሁኔታ አቃሏል።",long multi-clause sentence
+chal_010,long_declarative,"ተማሪዎቹ ለመጨረሻው ፈተና በጋራ በመዘጋጀት፣ የቤተ መጻሕፍቱን መረጃዎች በጥንቃቄ በማንበብና በመወያየት ጥሩ ውጤት አስመዝግበዋል።",long sentence with Ethiopic comma and ሐ
+chal_011,long_declarative,"አርሶ አደሮቹ የዝናቡን ወቅት ተከትሎ ማሳቸውን በሚገባ ስላረሱ እና የተሻለ ዘር ስለተጠቀሙ፣ የዘንድሮው ምርት ከባለፈው ዓመት የላቀ ሆኗል።",long sentence with ዓ
+chal_012,long_declarative,"አንድን አዲስ ቋንቋ በሚገባ ለመናገር ዕለታዊ ልምምድ፣ ትዕግሥትና ከቋንቋው ተናጋሪዎች ጋር በተደጋጋሚ መነጋገር እጅግ አስፈላጊ ነው።",long sentence with ዕ and comma
+chal_013,long_declarative,"የጥንት የኢትዮጵያ ጽሑፎች በብራና ላይ በጥንቃቄ ስለተጻፉ እስከ ዛሬ ድረስ ታሪካዊና ባህላዊ ቅርሶችን ጠብቀው ማቆየት ችለዋል።",long sentence
+chal_014,long_declarative,"በተራራማው አካባቢ የሚነፍሰው ቀዝቃዛ አየር በጠዋት ጉም ቢያስከትልም፣ ፀሐይዋ ስትወጣ ግን ሸለቆው ሁሉ በደማቅ ብርሃን ይሞላል።",long sentence with ፀ and ሐ
+chal_015,question,የአውቶቡሱ መነሻ ሰዓት ስንት ነው?,question with ዓ
+chal_016,question,ትናንት የላኩልህን ደብዳቤ በሰዓቱ ደረሰህ?,question
+chal_017,question,ነገ ወደ ባህር ዳር ለመሄድ ተዘጋጅተሃል?,question with city name
+chal_018,question,ይህንን ከባድ ሥራ ብቻህን እንዴት መጨረስ ቻልክ?,question
+chal_019,question,በአቅራቢያው ጥሩ የኢትዮጵያ ምግብ ቤት የት ይገኛል?,question
+chal_020,question,ለስብሰባው ሁሉም ባለድርሻ አካላት ተገኝተዋል?,question
+chal_021,question,የክረምቱ ዝናብ መቼ እንደሚያቆም ሰምተሃል?,question
+chal_022,question,ከሁለቱ መጽሐፎች የትኛውን ማንበብ ትመርጣለህ?,question with ሐ
+chal_023,function_words,"እንደሚታወቀው ግን፣ ከዚያ በኋላም ቢሆን ስለ ጉዳዩ ምንም አልተባለም።",dense function words
+chal_024,function_words,"ቢሆንም እንኳ፣ እስከዚያ ድረስ በመካከላቸው የነበረው ግንኙነት አልተቋረጠም።",dense function words
+chal_025,function_words,"ስለዚህም ለማንኛውም ሰው፣ ከእነርሱ በስተቀር ሌላ አማራጭ አልነበረም።",dense function words
+chal_026,function_words,"ምንም እንኳን ቢዘገይም፤ ነገር ግን በመጨረሻው ሰዓት ላይ ተሳክቶለታል።",function words with Ethiopic semicolon
+chal_027,function_words,"እነዚህን ነገሮች ሁሉ ከግምት ውስጥ በማስገባት፣ ወደፊት መራመድ ይገባናል።",function words
+chal_028,function_words,"ከዚህም ባሻገር፣ እንደ ቀድሞው ሁሉ በአንድነት መሥራት አለብን።",function words
+chal_029,rare_chars,"ጳውሎስና ጴጥሮስ ወደ አውሮፓ ሲጓዙ በፓሪስ ከተማ አርፈው ፑል እና ፔንሲል ገዙ።",covers ጳ ጴ ፑ ፔ
+chal_030,rare_chars,"ቫለንታይን እና ቬሮኒካ በቴሌቪዥን ጣቢያው ስለ ቫይረስ መከላከያ ተናገሩ።",covers ቫ ቬ
+chal_031,rare_chars,"ዠንግ ዡ እና ዤሮም ጋዜጣውን ገልጠው ስለ ጆሮ ጤና እና ጇንግ ታሪክ አነበቡ።",covers ዠ ዡ ዤ ጇ
+chal_032,rare_chars,"ኡመር እና ጓደኞቹ በመጬ እና በጫካው ውስጥ ጯሂ ወፎችንና ሿሚ ፏፏቴውን አዩ።",covers ኡ ጬ ጯ ሿ
+chal_033,rare_chars,"የንግሥት ኟንግ እና የጴንጤቆስጤ ታሪክ በመጽሐፉ መጨረሻ ላይ ተጠቅሷል።",covers ኟ ጴ
+chal_034,rare_chars,"ጳጉሜን አምስት ቀን ቬነስ ላይ የሚታየው ብርሃን በፔሩ ተራሮችም ታይቷል።",covers ጳ ቬ ፔ
+chal_035,rare_chars,"በቫቲካን አዳራሽ ውስጥ የቀረበው የሙዚቃ ዝግጅት በብዙ ሺህ ሰዎች ተወዷል።",covers ቫ
+chal_036,rare_chars,"አዲሱ የፑማ እና የፔፕሲ ማስታወቂያ በከተማው ዋና አደባባይ ተሰቅሏል።",covers ፑ ፔ
+chal_037,names_geo,አበበ ቢቂላ በሮም ኦሊምፒክ የማራቶን ውድድርን በባዶ እግሩ አሸነፈ።,person and city name
+chal_038,names_geo,ቅድስት እና ዳዊት ከአዲስ አበባ ተነስተው ወደ ጎንደር እና ላሊበላ ተጓዙ።,person and Ethiopian cities
+chal_039,names_geo,የዓባይ ወንዝ ከጣና ሐይቅ ተነስቶ በሱዳንና በግብፅ አድርጎ ይፈሳል።,geographic names with ዓ and ሐ
+chal_040,names_geo,ፕሮፌሰር መስፍን ወልደ ማርያም በኢትዮጵያ ጂኦግራፊ ላይ ብዙ ጽፈዋል።,person name and discipline
+chal_041,names_geo,ሀዋሳ እና አርባ ምንጭ በደቡብ ኢትዮጵያ የሚገኙ ውብ ከተሞች ናቸው።,Ethiopian cities
+chal_042,names_geo,ዶክተር ተስፋዬ ከናይሮቢ ወደ ካይሮ በረራ አድርጓል።,person and African capitals
+chal_043,loanwords,ኢንተርኔት እና ስማርት ስልክ የዕለት ተዕለት ግንኙነታችንን ቀይረውታል።,tech loanwords
+chal_044,loanwords,የዩኒቨርሲቲው ላቦራቶሪ በዘመናዊ ኮምፒውተር እና ሶፍትዌር ተደራጅቷል።,academic/tech loanwords
+chal_045,loanwords,ሆስፒታሉ አዲስ የኤክስሬይ ማሽን እና የላብራቶሪ ቴክኖሎጂ አስገብቷል።,medical loanwords
+chal_046,loanwords,የፊልም ዳይሬክተሩ በስቱዲዮው ውስጥ ካሜራውን እና ማይክሮፎኑን አስተካከለ።,media loanwords
+chal_047,loanwords,ፕሮጀክቱ በቴሌግራም እና በኢሜይል አማካኝነት ሪፖርቱን ለቡድኑ ላከ።,digital loanwords
+chal_048,loanwords,ሜካኒኩ የመኪናውን ሞተር፣ ባትሪ እና ፍሬን በሚገባ ፈትሿል።,automotive loanwords
+chal_049,numbers_words,በክፍሉ ውስጥ አርባ አምስት ተማሪዎች እና ሦስት መምህራን ይገኛሉ።,numbers in words
+chal_050,numbers_words,ለመጽሐፉ ህትመት ሁለት ሺህ አምስት መቶ ቅጂዎች ተዘጋጅተዋል።,thousands in words
+chal_051,numbers_words,ከአንድ መቶ ሃያ ኪሎ ሜትር ጉዞ በኋላ መንደሩ ጋር ደረስን።,distance number in words
+chal_052,numbers_words,በውድድሩ አንደኛ፣ ሁለተኛ እና ሦስተኛ የወጡት ተሸልመዋል።,ordinals in words
+chal_053,numbers_words,ከጠቅላላው በጀት ሰባ አምስት በመቶ የሚሆነው ለትምህርት ተመድቧል።,percentage in words
+chal_054,numbers_words,በቤተሰቡ ውስጥ ስድስት እህቶችና አራት ወንድሞች አሉ።,counts in words
+chal_055,dates_time_currency,"ዛሬ መስከረም አስራ አምስት ቀን ሁለት ሺህ አስራ ዘጠኝ ዓመተ ምሕረት ነው።",date spoken form
+chal_056,dates_time_currency,ስብሰባው ከጠዋቱ ሦስት ሰዓት ተኩል ላይ በዋናው አዳራሽ ይጀመራል።,time spoken form
+chal_057,dates_time_currency,የአንድ ኪሎ ቡና ዋጋ አምስት መቶ ሃምሳ ብር ከሃምሳ ሳንቲም ደርሷል።,currency spoken form
+chal_058,dates_time_currency,ባቡሩ ከምሽቱ አስራ ሁለት ሰዓት ከሩብ ላይ ከጣቢያው ይነሳል።,time spoken form
+chal_059,dates_time_currency,የአውሮፓ ኅብረት እና የአፍሪካ ኅብረት ስብሰባ በጥቅምት ወር ይካሄዳል።,organizations and month
+chal_060,dates_time_currency,የኢትዮጵያ ብሔራዊ ባንክ የውጭ ምንዛሪ መመሪያውን አሻሽሏል።,institution spoken form
+chal_061,dates_time_currency,የተባበሩት መንግሥታት ድርጅት የልማት ፕሮግራም አዲስ ሪፖርት አውጥቷል።,UN abbreviation spoken form
+chal_062,dates_time_currency,"ከሰኞ እስከ አርብ፣ ከጠዋቱ ሁለት ሰዓት እስከ አስር ሰዓት ቢሮው ክፍት ነው።",days and hours spoken form
+chal_063,colon_ethiopic,"የስኬት ዋናው ሚስጥር የሚከተለው ነው፦ ጠንክሮ መሥራት እና ተስፋ አለመቁረጥ።",tests Ethiopic preface mark ፦
+chal_064,semicolon_ethiopic,"የመጀመሪያው ክፍል በታሪክ ላይ ያተኩራል፤ ሁለተኛው ደግሞ በሳይንስ ላይ ይመሠረታል።",tests Ethiopic semicolon ፤
