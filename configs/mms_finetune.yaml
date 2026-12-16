@@ -1,0 +1,48 @@
+experiment_name: mms_amh_narrator01_v1
+
+framework:
+  repo: https://github.com/ylacombe/finetune-hf-vits
+  commit: 6f3f51f4d667f5c3eef89484d151ffd39d2c2b89
+  base_model_id: facebook/mms-tts-amh
+  language_code: amh
+
+data:
+  sample_rate: 16000
+  train_manifest: manifests/train.csv
+  validation_manifest: manifests/validation.csv
+  test_manifest: manifests/test.csv
+  hf_dataset_dir: data/processed/mms_16k
+  min_duration_sec: 1.5
+  max_duration_sec: 15.0
+
+training:
+  seed: 42
+  learning_rate: 2.0e-5
+  warmup_ratio: 0.05
+  lr_scheduler_type: linear
+  per_device_train_batch_size: 4
+  per_device_eval_batch_size: 4
+  gradient_accumulation_steps: 4
+  max_steps: 6000
+  save_steps: 500
+  eval_steps: 500
+  logging_steps: 50
+  save_total_limit: 4
+  fp16: true
+  dataloader_num_workers: 2
+  group_by_length: true
+  do_step_schedule_per_epoch: false
+
+evaluation:
+  challenge_texts: manifests/challenge_texts.csv
+  asr_model: agkphysics/wav2vec2-large-xlsr-53-amharic
+  noise_scale: 0.667
+  noise_scale_w: 0.8
+  speaking_rate: 1.0
+  spot_check_ids:
+    - chal_001
+    - chal_015
+    - chal_029
+    - chal_043
+    - chal_055
+    - chal_063
