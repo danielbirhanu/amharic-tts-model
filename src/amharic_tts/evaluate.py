@@ -15,7 +15,7 @@ from amharic_tts.io_utils import read_csv_rows, write_csv_rows, write_json
 from amharic_tts.normalize import apply_normalization
 from amharic_tts.synthesize import DEFAULT_ETHIOPIC_SUB_MAP, load_texts_file
 
-DEFAULT_ASR_MODEL = "drmeeseeks/whisper-medium-v2-amet"
+DEFAULT_ASR_MODEL = "agkphysics/wav2vec2-large-xlsr-53-amharic"
 _WHITESPACE_RE = re.compile(r"\s+")
 _PUNCT_STRIP_RE = re.compile(r"[።፣፤፦?!.,;:\"'()\[\]«»]+")
 
@@ -84,14 +84,14 @@ def _load_audio_16k(wav_path: Path) -> tuple[np.ndarray, float, float]:
     return audio, duration, rms
 
 
-def _run_whisper_asr(
+def _run_asr(
     audio_arrays: Sequence[np.ndarray],
     asr_model_id: str,
     device: str,
 ) -> list[str]:
     try:
         import torch
-        from transformers import WhisperForConditionalGeneration, WhisperProcessor
+        from transformers import pipeline
     except ImportError as exc:
         raise RuntimeError(
             "torch and transformers are required for ASR evaluation. "
@@ -101,28 +101,27 @@ def _run_whisper_asr(
     resolved_device = (
         ("cuda" if torch.cuda.is_available() else "cpu") if device == "auto" else device
     )
-    processor = WhisperProcessor.from_pretrained(asr_model_id)
-    model = WhisperForConditionalGeneration.from_pretrained(asr_model_id).to(resolved_device)
-    model.eval()
-
-    try:
-        forced_ids = processor.get_decoder_prompt_ids(language="amharic", task="transcribe")
-    except Exception:
-        forced_ids = None
+    asr = pipeline(
+        "automatic-speech-recognition",
+        model=asr_model_id,
+        device=0 if resolved_device == "cuda" else -1,
+    )
+    is_whisper = getattr(asr.model.config, "model_type", "") == "whisper"
 
     transcripts: list[str] = []
     for audio in audio_arrays:
         if len(audio) == 0:
             transcripts.append("")
             continue
-        feats = processor(audio, sampling_rate=16_000, return_tensors="pt").input_features.to(
-            resolved_device
-        )
-        gen_kwargs = {"forced_decoder_ids": forced_ids} if forced_ids is not None else {}
-        with torch.no_grad():
-            pred_ids = model.generate(feats, **gen_kwargs)
-        text = processor.batch_decode(pred_ids, skip_special_tokens=True)[0]
-        transcripts.append(text.strip())
+        payload = {"raw": audio, "sampling_rate": 16_000}
+        if is_whisper:
+            result = asr(
+                payload,
+                generate_kwargs={"language": "amharic", "task": "transcribe"},
+            )
+        else:
+            result = asr(payload)
+        transcripts.append(str(result.get("text", "")).strip())
     return transcripts
 
 
@@ -210,7 +209,7 @@ def evaluate_directory(
     corpus_cer: float | None = None
     corpus_wer: float | None = None
     if asr_model_id:
-        hyps = _run_whisper_asr(audio_arrays, asr_model_id, device)
+        hyps = _run_asr(audio_arrays, asr_model_id, device)
         refs_norm: list[str] = []
         hyps_norm: list[str] = []
         for rec, hyp in zip(records, hyps, strict=True):
